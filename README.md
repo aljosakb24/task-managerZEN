@@ -1,24 +1,21 @@
-# Task Manager
+# ✨ Task Manager
 
-## Setup
+Stay organized and get things done with our simple, beautiful task management app. Create tasks, organize them with filters, and track your progress all in one place.
 
-To get started with this task manager:
+## Features
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- 📝 Create and manage your daily tasks
+- 🏷️ Organize with custom filters
+- ✅ Mark tasks as complete
+- 🎨 Clean, intuitive interface
+- ⚡ Fast and responsive
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## Getting Started
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Use your preferred IDE**
+1. Clone the repo
+2. Run `npm install`
+3. Start with `npm run dev`
+4. Open your browser and start managing tasks!
 - Edit files directly within the Codespace and commit and push your changes once you're done.
 
 ## What technologies are used for this project?
@@ -31,14 +28,4 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
